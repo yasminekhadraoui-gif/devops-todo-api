@@ -76,4 +76,13 @@ kubectl port-forward svc/todo-api 8080:80
 
 ## Preuves
 
-Captures dans `screenshots/` (à ajouter).
+| Sujet | Capture |
+|---|---|
+| API (POST 201) | ![](screenshots/api-post-201.png) |
+| Métriques | ![](screenshots/metrics-endpoint.png) |
+| Logs JSON | ![](screenshots/json-logs.png) |
+| Prometheus targets | ![](screenshots/prometheus-targets-up.png) |
+| CI verte | ![](screenshots/ci-pipeline-green.png) |
+| Docker Hub | ![](screenshots/dockerhub-repo.png) |
+| Kubernetes pods | ![](screenshots/k8s-pods-svc.png) |
+| ZAP avant/après | ![](screenshots/zap-before-after.png) |
